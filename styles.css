@@ -437,3 +437,12 @@ footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border-soft); font-si
 .signature-image { height: 60px; width: auto; margin: 0 0 .5rem; }
 .signature-name { font-weight: 700; color: var(--text-strong); margin: 0; }
 .signature-title { color: var(--text-dim); font-size: .85rem; margin: .15rem 0 0; }
+
+/* ── Legal pages (generated from the policy Cratis Direct ships) ─────────── */
+.legal-block ul { margin: 0 0 1rem 1.25rem; padding: 0; }
+.legal-block li { color: var(--text); font-size: 1.05rem; line-height: 1.75; margin-bottom: .4rem; }
+.legal-block li strong { color: var(--text-strong); font-weight: 600; }
+.legal-block a { color: var(--accent, #7ec8f0); }
+.legal-table { width: 100%; border-collapse: collapse; margin: 0 0 1.25rem; font-size: .98rem; }
+.legal-table th, .legal-table td { text-align: left; padding: .6rem .75rem; border-bottom: 1px solid rgba(148, 163, 184, .25); color: var(--text); vertical-align: top; }
+.legal-table th { color: var(--text-strong); font-weight: 600; }

@@ -3,3 +3,4 @@ node_modules
 .pnp.*
 yarn.lock
 .playwright-mcp
+.ai-work/
