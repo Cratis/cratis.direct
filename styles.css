@@ -95,7 +95,6 @@ p { margin: 0 0 1rem; }
 .brand:hover { color: var(--text-strong); }
 .brand-mark { width: 2rem; height: 2rem; display: grid; place-items: center; }
 .brand-mark img { width: 1.7rem; height: 1.7rem; }
-.brand small { font-family: var(--mono); font-weight: 500; font-size: .7rem; color: var(--text-faint); margin-left: .15rem; }
 .nav-links { display: flex; align-items: center; gap: 1.5rem; }
 .nav-links a.link { color: var(--text-dim); font-size: .875rem; font-weight: 500; transition: color .2s; }
 .nav-links a.link:hover { color: var(--text-strong); }
@@ -371,7 +370,7 @@ footer { padding: 3rem 0 4rem; border-top: 1px solid var(--border-soft); font-si
     section { padding: 4rem 0; }
     .g2, .g3, .g4, .roadmap, .loops, .pipeline { grid-template-columns: minmax(0, 1fr); }
     .frame-bar .url { display: none; }
-    .brand small, .nav .pill { display: none; }
+    .nav .pill { display: none; }
     .nav .btn { white-space: nowrap; }
     .rung { grid-template-columns: 1fr; gap: .5rem; }
     .aspect { flex-direction: column; gap: .2rem; }
