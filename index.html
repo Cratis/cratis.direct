@@ -339,7 +339,7 @@
                         </tbody>
                     </table>
                 </div>
-                <p class="caption"><b>Excerpt of our own active governance</b> — 37 rule bindings across the 5 gates of the issue journey, read from the Designer.</p>
+                <p class="caption"><b>Excerpt of our own active governance</b> — 37 rule bindings across the 5 gates of the issue journey, read from the Designer in November 2026.</p>
             </div>
             <div class="prose reveal">
                 <h3 style="margin-bottom:1rem">Six kinds of evaluator. Pick the cheapest one that can decide.</h3>
@@ -694,12 +694,11 @@ POST https://&lt;direct&gt;/webhooks/alerts
             <div class="lane reveal"><h4>Content, marketing &amp; sales</h4>
                 <div class="mod"><div><b>Content Studio</b><span class="state live">Available</span></div><p>The blog journey from Brief to Publish, with voices and guidance.</p></div>
                 <div class="mod"><div><b>Marketing</b><span class="state live">Available</span></div><p>A content plan, LinkedIn publishing and a posting plan.</p></div>
-                <div class="mod"><div><b>Onboarding</b><span class="state live">Available</span></div><p>Get the organizations of a product you run for customers in the door: invitations, sign-ups, trials, seats, approvals and the emails around them.</p></div>
-                <div class="mod"><div><b>Sales</b><span class="state preview">Preview</span></div><p>Who is evaluating, what they asked for, and where each conversation stands.</p></div>
+                <div class="mod"><div><b>Commercial</b><span class="state live">Available</span></div><p>Get the organizations of a product you run for customers in the door: invitations, sign-ups, trials, seats, approvals and the emails around them.</p></div>
+                <div class="mod"><div><b>CRM</b><span class="state preview">Preview</span></div><p>Who is evaluating, what they asked for, and where each conversation stands.</p></div>
             </div>
             <div class="lane reveal"><h4>Platform</h4>
-                <div class="mod"><div><b>Workflows</b><span class="state preview">Preview</span></div><p>Schedules, reusable actions with receipts, and chains.</p></div>
-                <div class="mod"><div><b>Agents anywhere</b><span class="state live">Available</span></div><p>Cratis Direct as claim authority for agents running elsewhere over MCP.</p></div>
+                <div class="mod"><div><b>Agents anywhere</b><span class="state planned">Coming</span></div><p>Cratis Direct as claim authority for agents running elsewhere over MCP.</p></div>
             </div>
         </div>
     </div>
@@ -736,7 +735,7 @@ POST https://&lt;direct&gt;/webhooks/alerts
         </div>
 
         <div class="grid g3" style="margin-top:2rem">
-            <div class="card reveal"><span class="k">Credentials</span><h3>Never in the container spec.</h3><p>Provider keys, GitHub tokens and operational credentials arrive as a read-only secret file the entrypoint sources and deletes. They don't appear in <code>kubectl get job -o yaml</code> or <code>docker inspect</code>.</p></div>
+            <div class="card reveal"><span class="k">Credentials</span><h3>Supplied only when the work needs them.</h3><p>Cratis Direct owns the credentials. A worker has no repository credential or GitHub identity of its own: it gets credentials and operational access only when the scheduled work needs them, and a scoped callback token to report back.</p></div>
             <div class="card reveal"><span class="k">Source of truth</span><h3>GitHub is an integration.</h3><p>Cratis Direct records its own facts first and a reactor translates them into GitHub calls. A failed API call is something to recover, not a reason to lose the fact. Another provider means another adapter.</p></div>
             <div class="card reveal"><span class="k">Your models</span><h3>Bring your own provider.</h3><p>Anthropic, OpenAI, Azure OpenAI or any OpenAI-compatible endpoint. Pool several accounts. Each agent runs on one provider or draws from a pool, and never both.</p></div>
         </div>
@@ -785,9 +784,8 @@ POST https://&lt;direct&gt;/webhooks/alerts
                     <li><b>Today, inbox and notifications</b> by push, email, Slack and Microsoft Teams</li>
                     <li><b>The ladder to Fix:</b> signals, alerts, auto-heal and autonomous bug fixing</li>
                     <li><b>Content Studio, weekly digest, Marketing</b> and LinkedIn publishing</li>
-                    <li><b>Onboarding</b> for the customers of a managed product</li>
+                    <li><b>Commercial</b> for the customers of a managed product</li>
                     <li><b>Workers</b> on Docker, Kubernetes or your own machine, and MCP and REST access</li>
-                    <li><b>Agents anywhere:</b> Cratis Direct as claim authority for agents running elsewhere over MCP</li>
                 </ul>
             </div>
             <div class="rcol reveal">
@@ -796,14 +794,14 @@ POST https://&lt;direct&gt;/webhooks/alerts
                     <li><b>Governance packs</b> (available): starter rule sets you can adopt and adapt</li>
                     <li><b>Evidence export</b> (available) for reviewers and auditors</li>
                     <li><b>Learning loop</b> (preview): recurring failures and overrides propose rule changes</li>
-                    <li><b>Workflows</b> (preview): schedules, reusable actions with receipts, and chains</li>
-                    <li><b>Sales</b> (preview): who is evaluating, and where each conversation stands</li>
+                    <li><b>CRM</b> (preview): who is evaluating, and where each conversation stands</li>
                     <li><b>Wider watchdog coverage</b> as the internal checks are re-enabled</li>
                 </ul>
             </div>
             <div class="rcol reveal">
                 <h3><span class="dot"></span> Later</h3><span class="when">coming</span>
                 <ul>
+                    <li><b>Agents anywhere:</b> Cratis Direct as claim authority for agents running elsewhere over MCP</li>
                     <li><b>More content outlets</b> from one brief: newsletter, release notes, docs and more social channels</li>
                 </ul>
             </div>
@@ -822,7 +820,7 @@ POST https://&lt;direct&gt;/webhooks/alerts
             <div class="limit"><div><b>Agents are only as good as the rules you activate.</b><p>A gate that has no applicable rule holds. A weak rule set passes weak work, and Cratis Direct will show you the verdict either way.</p></div></div>
             <div class="limit"><div><b>LLM rules are judgement, not proof.</b><p>They carry a confidence threshold and never turn an unclear answer into a pass. Where you need proof, bind a deterministic or tool rule.</p></div></div>
             <div class="limit"><div><b>Production access is opt-in.</b><p>Without an operational grant, an alert investigation can only reason from the alert. Some internal watchdog checks are currently paused while we harden them.</p></div></div>
-            <div class="limit"><div><b>Some modules are previews.</b><p>Learning loop, Sales and Workflows are in preview, and the git and issue providers beyond GitHub are still coming. The module catalogue marks every one, and the Roadmap follows it.</p></div></div>
+            <div class="limit"><div><b>Some modules are previews.</b><p>Learning loop and CRM are in preview, and the git and issue providers beyond GitHub are still coming. The module catalogue marks every one, and the Roadmap follows it.</p></div></div>
             <div class="limit"><div><b>It's coming soon.</b><p>Cratis Direct runs our own work today. Access opens to others in stages, so the login below will only admit accounts we've enabled.</p></div></div>
         </div>
     </div>
